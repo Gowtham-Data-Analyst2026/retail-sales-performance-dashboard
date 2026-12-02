@@ -40,3 +40,9 @@ Retail Sales Performance Dashboard created using Power BI.
 
 Insights will be added based on the dashboard analysis.# retail-sales-performance-dashboard
 Retail Sales Analysis using PowerBI
+
+
+## Dashboard Preview
+
+![Retail Sales Dashboard](dashboard.png)
+
